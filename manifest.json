@@ -1,9 +1,9 @@
 {
   "id": "plantdeck",
   "name": "PlantDeck",
-  "version": "0.2.0",
+  "version": "0.2.6",
   "minAppVersion": "1.5.0",
-  "description": "Local-first visual indoor plant library, care calendar, and watering tracker with room filters, one-click logs, local photos, and optional Flora Codex search.",
+  "description": "Local-first visual indoor plant library, care calendar, watering tracker, growth photo timeline, and zero-config species search.",
   "author": "fjordor-dev",
   "authorUrl": "https://github.com/fjordor-dev",
   "isDesktopOnly": false
