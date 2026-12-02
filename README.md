@@ -50,16 +50,14 @@ PlantDeck is local-first and sends **no vault contents, personal notes, care log
 - **Image download protection:** Downloaded images are validated against supported image signatures (JPEG, PNG, WebP, GIF), capped at 3 MiB before processing, and compressed locally to `<= 50 KB`.
 - **API key security:** Optional Flora Codex API keys are stored using Obsidian's built-in `SecretStorage` when available.
 
+---
+
 ## Part of the Deck Suite
 
-- **[ReadDeck](https://github.com/fjordor-dev/readdeck)** — Visual book library & built-in EPUB reader
-- **[WatchDeck](https://github.com/fjordor-dev/watchdeck)** — Visual movie & TV series library
-- **[SpinDeck](https://github.com/fjordor-dev/spindeck)** — Visual music library & listening log
-- **[RecipeDeck](https://github.com/fjordor-dev/recipedeck)** — Visual recipe library & kitchen companion
-- **[PlantDeck](https://github.com/fjordor-dev/plantdeck)** — Visual indoor plant library & care tracker
+A collection of local-first visual library plugins for Obsidian ? vibe-coded with AI assistance.
 
-## License & Attribution
-
-Released under the [MIT License](LICENSE).
-
-PlantDeck is an independent community plugin and is not affiliated with Obsidian, iNaturalist, or Flora Codex. Plant metadata and reference photographs belong to their respective rights holders.
+- **[ReadDeck](https://github.com/fjordor-dev/readdeck)** ? Visual book library & built-in EPUB reader
+- **[WatchDeck](https://github.com/fjordor-dev/watchdeck)** ? Visual movie & TV series library
+- **[SpinDeck](https://github.com/fjordor-dev/spindeck)** ? Visual music library & listening log
+- **[RecipeDeck](https://github.com/fjordor-dev/recipedeck)** ? Visual recipe library & kitchen companion
+- **[PlantDeck](https://github.com/fjordor-dev/plantdeck)** ? Visual indoor plant library & care tracker
