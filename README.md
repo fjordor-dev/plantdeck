@@ -61,3 +61,6 @@ A collection of local-first visual library plugins for Obsidian — vibe-coded w
 - **[SpinDeck](https://github.com/fjordor-dev/spindeck)** — Visual music library & listening log
 - **[RecipeDeck](https://github.com/fjordor-dev/recipedeck)** — Visual recipe library & kitchen companion
 - **[PlantDeck](https://github.com/fjordor-dev/plantdeck)** — Visual indoor plant library & care tracker
+- **[GameDeck](https://github.com/fjordor-dev/gamedeck)** — Visual video game library & play log
+- **[CollectDeck](https://github.com/fjordor-dev/collectdeck)** — Local-first collection catalog & custom database
+- **[HealthDeck](https://github.com/fjordor-dev/healthdeck)** — Local-first personal health journal & medical log
