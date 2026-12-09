@@ -54,7 +54,7 @@ PlantDeck is local-first and sends **no vault contents, personal notes, care log
 
 ## Part of the Deck Suite
 
-A collection of local-first visual library plugins for Obsidian — vibe-coded with AI assistance.
+A collection of local-first visual library and workflow plugins for Obsidian — vibe-coded with AI assistance.
 
 - **[ReadDeck](https://github.com/fjordor-dev/readdeck)** — Visual book library & built-in EPUB reader
 - **[WatchDeck](https://github.com/fjordor-dev/watchdeck)** — Visual movie & TV series library
@@ -64,3 +64,4 @@ A collection of local-first visual library plugins for Obsidian — vibe-coded w
 - **[GameDeck](https://github.com/fjordor-dev/gamedeck)** — Visual video game library & play log
 - **[CollectDeck](https://github.com/fjordor-dev/collectdeck)** — Local-first collection catalog & custom database
 - **[HealthDeck](https://github.com/fjordor-dev/healthdeck)** — Local-first personal health journal & medical log
+- **[ConfigDeck](https://github.com/fjordor-dev/configdeck)** — Plugin notes, profiles, secret scrubber, diffs & portable vault snapshots
