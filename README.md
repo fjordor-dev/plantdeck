@@ -1,6 +1,6 @@
 # PlantDeck
 
-A local-first visual indoor plant library, care calendar, watering tracker, and growth photo journal for Obsidian. Organize your houseplants by room, log watering, fertilizing, repotting, and pest care in one click, and keep everything stored as clean, portable Markdown notes.
+A local-first visual indoor plant library, care calendar, watering tracker and growth photo journal for Obsidian. Organize your houseplants by room, log watering, fertilizing, repotting, and pest care in one click and keep everything stored as clean, portable Markdown notes.
 
 ![PlantDeck Library](https://raw.githubusercontent.com/fjordor-dev/plantdeck/main/assets/library.png)
 
